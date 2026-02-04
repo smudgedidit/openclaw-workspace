@@ -1,0 +1,14 @@
+# Electron UI files (separate repo)
+package.json
+tsconfig.json
+vite.config.ts
+index.html
+electron/
+src/
+public/
+
+# Sensitive data
+*.token
+*.key
+.env
+.env.local
